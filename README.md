@@ -67,3 +67,7 @@ Each frame, the rasterizer projects the triangles and fills them with a per-char
 ## Third-party
 
 [stb_image](https://github.com/nothings/stb) and [nanosvg](https://github.com/memononen/nanosvg), both in `third_party/`.
+
+## License
+
+[MIT](LICENSE). The libraries in `third_party/` keep their own licenses.
